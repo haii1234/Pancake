@@ -10,7 +10,7 @@
 ---
 
 ## 🔍 2025 Job Listings
-*Found 27682 roles across 205 companies*
+*Found 27683 roles across 205 companies*
 
 
 <table>
@@ -358,6 +358,14 @@
 
   <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Technical Support Intern</div></td>
   <td>12/29</td>
+</tr>
+  <tr>
+  <td>
+  <div style="display: inline-flex; align-items: center; white-space: nowrap;"><a href="https://careers.tsmc.com/en_US/careers/SearchJobs/?542=13100&542_format=486&listFilterMode=1&jobRecordsPerPage=100&"><img src="https://cdn.brandfetch.io/tsmc.com/w/400/h/400?c=1id3bKTXJOZMzbEUjOA" alt="TSMC" height="20" style="vertical-align:middle; margin-right:6px;"> TSMC</a></div>
+</td>
+
+  <td><div style="max-height:4.5em; overflow:auto; white-space:normal;">Japanese AI Document Editor Intern</div></td>
+  <td>12/27</td>
 </tr>
   <tr>
   <td>
